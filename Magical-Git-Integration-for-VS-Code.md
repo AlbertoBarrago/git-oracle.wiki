@@ -2,6 +2,8 @@
 
 Welcome to the Git Oracle community wiki! This is a place for users and contributors to learn about Git Oracle, share tips, and collaborate on making this extension even better.
 
+# 🚨 PLS HELP ME TO COMPLETE THE GUIDE ^^
+
 ## 📚 Getting Started
 
 - [Installation Guide](./Installation.md)
